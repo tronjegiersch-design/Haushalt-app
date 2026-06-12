@@ -165,6 +165,90 @@
     color:#fff;display:grid;place-items:center;font-size:18px;flex:none}
 
   .footer{max-width:1100px;margin:46px auto 0;text-align:center;color:var(--ink-soft);font-size:12px;line-height:1.6}
+
+  /* ===== Screen 6: Auth / Registrierung ===== */
+  .auth{flex:1;display:flex;flex-direction:column;padding:24px 24px 26px;background:var(--cream)}
+  .auth .mini{font-size:22px;font-weight:800;text-align:center;margin-bottom:4px}
+  .auth .mini .two{width:24px;height:24px;font-size:13px;vertical-align:-5px;box-shadow:none}
+  .auth h2{font-size:19px;font-weight:800;text-align:center;margin:10px 0 2px}
+  .auth p.sub{font-size:13px;color:var(--ink-soft);text-align:center;margin-bottom:22px}
+  .input{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;font-size:13px;
+    color:var(--ink-soft);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .input b{color:var(--ink)}
+  .divider{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:11px;margin:14px 0}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+  .social{display:flex;gap:10px}
+  .social .s{flex:1;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:18px}
+  .auth .spacer{flex:1}
+  .auth .legal{font-size:11px;color:var(--ink-soft);text-align:center;margin-top:14px;line-height:1.5}
+
+  /* ===== Screen 7: Foto-Upload ===== */
+  .upl{flex:1;display:flex;flex-direction:column;padding:18px 22px 22px;background:var(--cream)}
+  .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 16px}
+  .cell{aspect-ratio:3/4;border-radius:16px;display:grid;place-items:center;font-size:26px;position:relative}
+  .cell.filled{color:#fff}
+  .cell.empty{background:#fff;border:2px dashed var(--terra);color:var(--terra);font-size:24px}
+  .cell .x{position:absolute;top:5px;right:5px;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.5);
+    color:#fff;font-size:11px;display:grid;place-items:center}
+  .cell .drag{position:absolute;bottom:5px;left:5px;background:rgba(0,0,0,.45);color:#fff;font-size:9px;padding:2px 6px;border-radius:8px}
+  .hint{font-size:12px;color:var(--ink-soft);line-height:1.5;margin-bottom:8px}
+
+  /* ===== Screen 8: It's a Match! ===== */
+  .matchpop{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 26px;
+    background:linear-gradient(165deg,#E07A5F 0%,#D85E7A 50%,#7A5C8E 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .matchpop::before{content:"✨";position:absolute;top:50px;left:30px;font-size:24px;opacity:.8}
+  .matchpop::after{content:"🌟";position:absolute;bottom:120px;right:30px;font-size:22px;opacity:.8}
+  .matchpop .big{font-size:30px;font-weight:800;line-height:1.1;margin-bottom:6px}
+  .matchpop .score{font-size:14px;font-weight:700;background:rgba(255,255,255,.2);padding:6px 14px;border-radius:20px;margin-bottom:26px}
+  .avapair{display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+  .avapair .big-ava{width:96px;height:96px;border-radius:50%;border:4px solid #fff;display:grid;place-items:center;font-size:44px}
+  .avapair .big-ava:nth-child(2){margin-left:-24px}
+  .avapair .heart{position:absolute;font-size:34px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+  .matchpop .who{font-size:15px;opacity:.95;margin-bottom:26px;line-height:1.5}
+  .matchpop .btn{max-width:240px}
+
+  /* ===== Screen 9: Filter ===== */
+  .flt{flex:1;display:flex;flex-direction:column;padding:16px 22px 20px;background:var(--cream);overflow:hidden}
+  .flt .row{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+  .flt h2{font-size:20px;font-weight:800}
+  .flt .reset{font-size:12px;color:var(--terra-d);font-weight:700}
+  .flt .group{margin-top:16px}
+  .flt .glabel{font-size:13px;font-weight:700;margin-bottom:10px;display:flex;justify-content:space-between}
+  .flt .glabel span{color:var(--terra-d);font-weight:700}
+
+  /* ===== Screen 10: Eigenes Profil ===== */
+  .me{flex:1;display:flex;flex-direction:column;background:var(--cream);overflow:hidden}
+  .me-head{background:linear-gradient(160deg,var(--terra),var(--pink));padding:24px 22px 30px;color:#fff;text-align:center;position:relative}
+  .me-head .ring{width:96px;height:96px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-size:44px;
+    background:rgba(255,255,255,.18);border:3px solid #fff;position:relative}
+  .me-head .pct{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);background:#fff;color:var(--terra-d);
+    font-size:10px;font-weight:800;padding:3px 9px;border-radius:12px;white-space:nowrap}
+  .me-head h2{font-size:21px;font-weight:800;margin-top:6px}
+  .me-head .loc{font-size:13px;opacity:.92;margin-top:2px}
+  .me-body{flex:1;padding:18px 20px}
+  .me-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+  .me-card .ttl{font-size:11px;font-weight:700;color:var(--terra-d);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px}
+  .me-card .tags{margin:0}
+  .me-card .tag{background:var(--cream);color:var(--ink);border:1px solid var(--line)}
+  .me-row{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:13px 16px;margin-bottom:10px;font-size:14px;font-weight:600}
+  .me-row .r{color:var(--ink-soft);font-weight:500}
+
+  /* ===== Screen 11: Premium ===== */
+  .prem{flex:1;display:flex;flex-direction:column;padding:22px 22px 24px;
+    background:linear-gradient(170deg,#3D405B 0%,#2C2E45 100%);color:#fff;text-align:center}
+  .prem .crown{font-size:40px;margin-bottom:8px}
+  .prem h2{font-size:23px;font-weight:800}
+  .prem h2 .two{width:26px;height:26px;font-size:14px;vertical-align:-5px;box-shadow:none}
+  .prem .sub{font-size:13px;opacity:.8;margin:6px 0 22px}
+  .feat{display:flex;align-items:center;gap:12px;text-align:left;background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:13px}
+  .feat .e{font-size:20px;flex:none}
+  .feat b{display:block;font-size:13.5px}
+  .feat small{opacity:.7;font-size:11.5px}
+  .prem .spacer{flex:1}
+  .prem .btn-gold{background:linear-gradient(135deg,var(--sand),var(--terra));color:#3D2A1E;font-weight:800}
+  .prem .price{font-size:11px;opacity:.7;margin-top:10px}
 </style>
 </head>
 <body>
@@ -302,6 +386,162 @@
             <div class="field">Nachricht schreiben …</div>
             <div class="send">➤</div>
           </div>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 6 · REGISTRIERUNG -->
+    <div class="frame-wrap">
+      <div class="screen-label">6 · Registrierung</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="auth">
+          <div class="mini">Love <span class="two">2</span> Travel</div>
+          <h2>Konto erstellen</h2>
+          <p class="sub">Schon in 2 Minuten startklar fürs nächste Abenteuer.</p>
+          <div class="input">📧 &nbsp;<b>du@beispiel.de</b></div>
+          <div class="input">🔒 &nbsp;Passwort</div>
+          <div class="input">🎂 &nbsp;Geburtsdatum</div>
+          <button class="btn btn-primary" style="color:#fff;background:linear-gradient(135deg,var(--terra),var(--pink))">Weiter</button>
+          <div class="divider">oder weiter mit</div>
+          <div class="social"><div class="s"></div><div class="s">G</div><div class="s">f</div></div>
+          <div class="spacer"></div>
+          <div class="legal">Mit dem Fortfahren akzeptierst du unsere Nutzungs­bedingungen &amp; Datenschutz­richtlinie.</div>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 7 · FOTO-UPLOAD -->
+    <div class="frame-wrap">
+      <div class="screen-label">7 · Fotos hinzufügen</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="upl">
+          <div class="progress"><i style="width:38%"></i></div>
+          <div class="step" style="font-size:12px;font-weight:700;color:var(--terra-d);letter-spacing:.5px;text-transform:uppercase">Schritt 3 von 8</div>
+          <h2 style="font-size:21px;font-weight:800;margin:8px 0 4px">Zeig dich von deiner Reise-Seite</h2>
+          <p class="hint">Lade bis zu 6 Fotos hoch – am besten unterwegs. Ziehen zum Sortieren, erstes Bild ist dein Hauptfoto.</p>
+          <div class="grid6">
+            <div class="cell filled" style="background:linear-gradient(160deg,#F6B17A,#E07A5F)">🏝️<span class="drag">Hauptfoto</span></div>
+            <div class="cell filled" style="background:linear-gradient(160deg,#9BD3C8,#3D7EA6)">🏔️<span class="x">✕</span></div>
+            <div class="cell filled" style="background:linear-gradient(160deg,#F4A6A0,#7A5C8E)">🛶<span class="x">✕</span></div>
+            <div class="cell empty">＋</div>
+            <div class="cell empty">＋</div>
+            <div class="cell empty">＋</div>
+          </div>
+          <p class="hint">💡 Tipp: Profile mit 4+ Fotos bekommen deutlich mehr Matches.</p>
+          <div class="spacer" style="flex:1"></div>
+          <button class="btn btn-primary" style="color:#fff;background:linear-gradient(135deg,var(--terra),var(--pink))">Weiter</button>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 8 · IT'S A MATCH -->
+    <div class="frame-wrap">
+      <div class="screen-label">8 · Es ist ein Match!</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar" style="color:#fff"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="matchpop">
+          <div class="big">Es ist ein<br>Match! 🎉</div>
+          <div class="score">92 % Reise-Kompatibilität</div>
+          <div class="avapair">
+            <div class="big-ava" style="background:linear-gradient(135deg,#F6B17A,#E07A5F)">🧳</div>
+            <span class="heart">❤️</span>
+            <div class="big-ava" style="background:linear-gradient(135deg,#9BD3C8,#3D7EA6)">🏝️</div>
+          </div>
+          <div class="who"><b>Du</b> und <b>Lena</b> reist ihr beide<br>am liebsten spontan &amp; zu zweit.</div>
+          <button class="btn btn-primary" style="max-width:240px">Nachricht schreiben</button>
+          <button class="btn btn-ghost" style="max-width:240px">Weiter entdecken</button>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 9 · FILTER -->
+    <div class="frame-wrap">
+      <div class="screen-label">9 · Filter</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="flt">
+          <div class="row"><h2>Filter</h2><span class="reset">Zurücksetzen</span></div>
+          <div class="group">
+            <div class="glabel">Entfernung <span>50 km</span></div>
+            <div class="slider"><div class="knob" style="left:42%"></div></div>
+          </div>
+          <div class="group">
+            <div class="glabel">Alter <span>24 – 35</span></div>
+            <div class="slider"><div class="knob" style="left:28%"></div><div class="knob" style="left:70%"></div></div>
+          </div>
+          <div class="group">
+            <div class="glabel">Reisestil</div>
+            <div class="chips">
+              <span class="chip on">🎒 Backpacking</span>
+              <span class="chip">🏨 Komfort</span>
+              <span class="chip on">🚐 Roadtrip</span>
+              <span class="chip">🏖️ Strand</span>
+              <span class="chip on">🏕️ Camping</span>
+            </div>
+          </div>
+          <div class="group">
+            <div class="glabel">Reist am liebsten</div>
+            <div class="chips">
+              <span class="chip">🧍 Allein</span>
+              <span class="chip on">👫 Zu zweit</span>
+              <span class="chip">👥 Gruppe</span>
+            </div>
+          </div>
+          <div class="spacer" style="flex:1"></div>
+          <button class="btn btn-primary" style="color:#fff;background:linear-gradient(135deg,var(--terra),var(--pink))">128 Reisende anzeigen</button>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 10 · EIGENES PROFIL -->
+    <div class="frame-wrap">
+      <div class="screen-label">10 · Mein Profil</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar" style="color:#fff"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="me">
+          <div class="me-head">
+            <div class="ring">🧳<div class="pct">Profil zu 80 % fertig</div></div>
+            <h2>Jonas, 30</h2>
+            <div class="loc">📍 Berlin · gerade in Lissabon</div>
+          </div>
+          <div class="me-body">
+            <div class="me-card">
+              <div class="ttl">Mein Reisestil</div>
+              <div class="tags">
+                <span class="tag">🎒 Backpacking</span>
+                <span class="tag">🚐 Roadtrip</span>
+                <span class="tag">🏕️ Camping</span>
+                <span class="tag">👫 zu zweit</span>
+              </div>
+            </div>
+            <div class="me-row">🫶 Nähe ↔ Freiraum <span class="r">Ausgewogen</span></div>
+            <div class="me-row">🌍 Lieblingsland <span class="r">Portugal</span></div>
+            <div class="me-row">✏️ Profil bearbeiten <span class="r">›</span></div>
+            <div class="me-row">⚙️ Einstellungen <span class="r">›</span></div>
+          </div>
+          <div class="tabbar"><div>🧭</div><div>💬</div><div>❤️</div><div class="active">👤</div></div>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- 11 · PREMIUM -->
+    <div class="frame-wrap">
+      <div class="screen-label">11 · Love 2 Travel Plus</div>
+      <div class="phone"><div class="scr">
+        <div class="statusbar" style="color:#fff"><span>9:41</span><span class="dots">●●● ▮</span></div>
+        <div class="prem">
+          <div class="crown">👑</div>
+          <h2>Love <span class="two">2</span> Travel Plus</h2>
+          <div class="sub">Mehr matchen. Weiter reisen.</div>
+          <div class="feat"><span class="e">🌐</span><div><b>Weltweit entdecken</b><small>Match mit Reisenden an deinem nächsten Ziel</small></div></div>
+          <div class="feat"><span class="e">❤️</span><div><b>Unbegrenzte Likes</b><small>Wische ohne Tageslimit</small></div></div>
+          <div class="feat"><span class="e">👀</span><div><b>Sieh, wer dich mag</b><small>Alle Likes auf einen Blick</small></div></div>
+          <div class="feat"><span class="e">⭐</span><div><b>5 Super-Likes pro Woche</b><small>Fall direkt auf</small></div></div>
+          <div class="spacer"></div>
+          <button class="btn btn-gold">Plus freischalten</button>
+          <div class="price">ab 9,99 € / Monat · jederzeit kündbar</div>
         </div>
       </div></div>
     </div>
